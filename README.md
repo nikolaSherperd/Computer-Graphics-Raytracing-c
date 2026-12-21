@@ -1,4 +1,4 @@
-# Computer-Graphics-Raytracing-# Computer Graphics — Ray Tracing in C
+# Computer Graphics — Ray Tracing in C
 
 An exploration of computer graphics and ray tracing through implementation in the C programming language.
 
