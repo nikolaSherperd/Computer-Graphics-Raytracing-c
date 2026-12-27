@@ -48,9 +48,11 @@ This roadmap describes the intended direction; individual capabilities will be d
 
 ## Project Status
 
-**Status:** Initial development.
+**Status:** Project setup; ray-tracing code has not been started yet.
 
-The repository is being established as a practical exploration of computer graphics, numerical methods, and low-level rendering implementation in C.
+**Next milestone:** Learn the basics of 3D vectors by representing a vector with `x`, `y`, and `z` values, then implement vector addition and subtraction in C.
+
+**Milestone complete when:** A small C program can add and subtract two 3D vectors and display the results.
 
 ## License
 
